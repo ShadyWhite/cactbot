@@ -169,35 +169,80 @@ Options.Triggers.push({
   timelineReplace: [
     {
       'locale': 'en',
-      'replaceText': {},
+      'replaceText': {
+        'Claw to Tail/Tail to Claw \\(Tail/Claw\\)': 'Tail/Claw',
+        'Claw to Tail \\(Tail\\)': 'Tail',
+        'Tail to Claw \\(Claw\\)': 'Claw',
+        'Nigh-drawn Eruption/Far-flung Eruption': 'Nigh-drawn/Far-flung Eruption',
+        'Far-flung Eruption/Nigh-drawn Eruption': 'Far-flung/Nigh-drawn Eruption',
+        'Knowledge Level 4 Holy/Knowledge Level 3 Flare/Knowledge Level 5 Death/Prime Knowledge Level Death':
+          'Knowledge Level Check',
+        'Central Gardening/Side Gardening': 'Central/Side Gardening',
+        'Side Gardening/Central Gardening': 'Side/Central Gardening',
+        'Regurgitomato/Regurgitonion': 'Regurgitomato/onion',
+        'Regurgitonion/Regurgitomato': 'Regurgitonion/tomato',
+        'Rotten Tomato/Rotten Onion': 'Rotten Tomato/Onion',
+        'Shapeshifting Supercell': 'Supercell',
+        'Right-Left Combination/Left-Right Combination': 'Right-Left/Left-Right Combination',
+        'Tiny Flare/Tiny Holy': 'Tiny Flare/Holy',
+        'Storm\'s Breath/Poison Breath': 'Storm\'s/Poison Breath',
+        'Ancient Fire III/Ancient Blizzard III/Ancient Thunder III':
+          'Ancient Fire/Blizzard/Thunder III',
+        'Ancient Blizzard III/Ancient Thunder III/Ancient Fire III':
+          'Ancient Blizzard/Thunder/Fire III',
+        'Ancient Thunder III/Ancient Fire III/Ancient Blizzard III':
+          'Ancient Thunder/Fire/Blizzard III',
+        'Severed Fire III/Severed Blizzard III/Severed Thunder III':
+          'Severed Fire/Blizzard/Thunder III',
+        'Severed Blizzard III/Severed Thunder III/Severed Fire III':
+          'Severed Blizzard/Thunder/Fire III',
+        '(?<!/)Ancient Fire III/Ancient Blizzard III(?!/)': 'Ancient Fire/Blizzard III',
+        'Ancient Fire III/Ancient Thunder III': 'Ancient Fire/Thunder III',
+        'Ancient Blizzard III/Ancient Fire III': 'Ancient Blizzard/Fire III',
+        '(?<!/)Ancient Blizzard III/Ancient Thunder III(?!/)': 'Ancient Blizzard/Thunder III',
+        '(?<!/)Ancient Thunder III/Ancient Fire III(?!/)': 'Ancient Thunder/Fire III',
+        'Ancient Thunder III/Ancient Blizzard III': 'Ancient Thunder/Blizzard III',
+        'Severed Fire III/Severed Blizzard III(?!/)': 'Severed Fire/Blizzard III',
+        'Severed Blizzard III/Severed Fire III': 'Severed Blizzard/Fire III',
+        '(?<!/)Severed Blizzard III/Severed Thunder III(?!/)': 'Severed Blizzard/Thunder III',
+        'Fire IV/Blizzard IV/Thunder IV': 'Element',
+        'Blizzard IV/Thunder IV/Fire IV': 'Element',
+        'Thunder IV/Fire IV/Blizzard IV': 'Element',
+      },
     },
     {
       'locale': 'de',
+      'missingTranslations': true,
       'replaceSync': {},
       'replaceText': {},
     },
     {
       'locale': 'fr',
+      'missingTranslations': true,
       'replaceSync': {},
       'replaceText': {},
     },
     {
       'locale': 'ja',
+      'missingTranslations': true,
       'replaceSync': {},
       'replaceText': {},
     },
     {
       'locale': 'cn',
+      'missingTranslations': true,
       'replaceSync': {},
       'replaceText': {},
     },
     {
       'locale': 'tc',
+      'missingTranslations': true,
       'replaceSync': {},
       'replaceText': {},
     },
     {
       'locale': 'ko',
+      'missingTranslations': true,
       'replaceSync': {},
       'replaceText': {},
     },
